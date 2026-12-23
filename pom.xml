@@ -7,7 +7,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.2</version>
+        <version>4.1.4</version>
         <relativePath/>
     </parent>
     <repositories>
@@ -40,19 +40,10 @@
     <properties>
         <java.version>25</java.version>
         <kotlin.version>2.4.21</kotlin.version>
-        <spring-framework.version>7.0.9</spring-framework.version>
         <mockk.version>1.14.12</mockk.version>
         <springdoc.version>3.2.0</springdoc.version>
         <nav-foedselsnummer.version>1.0-SNAPSHOT.6</nav-foedselsnummer.version>
         <kontrakter.version>4.0_20261120100915_9bfc3c0</kontrakter.version>
-
-        <!--
-            Pga kritisk sårbarhet: overstyrer for å tvinge bruk av sikker versjon av netty og tomcat.
-            Kan fjernes etter oppdatering av spring-boot-starter-parent til > 4.0.6
-        -->
-
-        <netty.version>4.2.17.Final</netty.version>
-        <tomcat.version>11.0.25</tomcat.version>
     </properties>
 
     <dependencies>
